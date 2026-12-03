@@ -43,7 +43,7 @@ flowchart TB
   WAN --- E33
   E38 --- DEV
   E39 --- LEIA
-  classDef router fill:#1F3864,color:#fff,stroke:#1F3864
+  classDef router fill:#DBEAFE,color:#1F3864,stroke:#1F3864
   classDef lan fill:#DCFCE7,stroke:#14532d,color:#14532d
   classDef dmz fill:#DBEAFE,stroke:#1e3a5f,color:#1e3a5f
   classDef ext fill:#F3F4F6,stroke:#6B7280,color:#111
