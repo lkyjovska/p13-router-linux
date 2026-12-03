@@ -1,0 +1,10 @@
+services:
+  web:
+    image: nginx:alpine
+    container_name: web-devops
+    restart: unless-stopped
+    ports:
+      - "8888:80"
+      - "80:80"
+    volumes:
+      - ./html:/usr/share/nginx/html:ro

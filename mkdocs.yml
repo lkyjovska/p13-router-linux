@@ -1,0 +1,55 @@
+site_name: P13 · Router Linux con 4 patas
+site_description: Router Linux en VMware explicado paso a paso, con diagramas
+site_author: Lenka Kyjovska
+site_url: https://lkyjovska.github.io/p13-router-linux/
+repo_url: https://github.com/lkyjovska/p13-router-linux
+repo_name: lkyjovska/p13-router-linux
+copyright: Lenka Kyjovska · 2º Redes (ASIR) · IES Politécnico Jesús Marín
+
+theme:
+  name: material
+  language: es
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: teal
+      toggle: { icon: material/weather-night, name: Modo oscuro }
+    - scheme: slate
+      primary: indigo
+      accent: teal
+      toggle: { icon: material/weather-sunny, name: Modo claro }
+  features:
+    - navigation.instant
+    - navigation.footer
+    - navigation.top
+    - content.code.copy
+    - content.tabs.link
+    - search.highlight
+
+nav:
+  - Inicio: index.md
+  - 1. La red en VMware: 01-red.md
+  - 2. El router: 02-router.md
+  - 3. tcpdump y Wireshark: 03-tcpdump-wireshark.md
+  - 4. iptraf-ng: 04-iptraf.md
+  - 5. traceroute: 05-traceroute.md
+  - 6. DHCP: 06-dhcp.md
+  - 7. Bonjour y APIPA: 07-bonjour-apipa.md
+  - 8. dig: 08-dig.md
+  - 9. Balanceador 75/25: 09-balanceador.md
+  - 10. Problemas: 10-problemas.md
+  - Glosario: glosario.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - attr_list
+  - tables
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed: { alternate_style: true }
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format

@@ -1,0 +1,26 @@
+source /etc/network/interfaces.d/*
+
+# Loopback
+auto lo
+iface lo inet loopback
+
+# WAN (ens33) - adaptador 1: VMnet0 (cable del aula)
+auto ens33
+iface ens33 inet static
+    address 192.168.58.147/24
+    gateway 192.168.58.1
+
+# Segunda pata externa (ens37) - VMnet1 (andared)
+auto ens37
+iface ens37 inet static
+    address 192.168.58.148/24
+
+# LAN (ens38) - VMnet10 - DevOps
+auto ens38
+iface ens38 inet static
+    address 192.168.10.1/24
+
+# DMZ (ens39) - VMnet11 - leia
+auto ens39
+iface ens39 inet static
+    address 192.168.11.1/24
