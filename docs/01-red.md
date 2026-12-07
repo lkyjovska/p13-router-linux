@@ -46,4 +46,4 @@ sudo reboot
 !!! tip "Analogía"
     Es como tener dos cargadores de móvil, uno para casa y otro para el trabajo: el móvil (chewie) es el mismo, solo cambias lo que enchufas a la pared.
 
-Puedes ver el archivo del aula aquí: [interfaces.aula](archivos/interfaces.aula).
+Puedes ver el archivo del aula aquí: [interfaces.aula](archivos/ej2.2/interfaces.aula).

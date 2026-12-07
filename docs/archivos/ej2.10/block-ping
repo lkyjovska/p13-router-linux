@@ -1,0 +1,14 @@
+#!/bin/bash
+# Se ejecuta ANTES de levantar CUALQUIER interfaz (ejercicio 2.10)
+# Ignoramos la interfaz de loopback (lo)
+if [ "$IFACE" = "lo" ]; then
+    exit 0
+fi
+# Regla: el router no puede hacer ping a DevOps (192.168.10.2)
+IPTABLES_RULE="-A OUTPUT -p icmp --icmp-type echo-request -d 192.168.10.2 -j DROP"
+# Solo la anadimos si no existe ya (asi no se duplica con cada tarjeta)
+if ! iptables-save | grep -q -- "-d 192.168.10.2/32 -p icmp -m icmp --icmp-type 8 -j DROP"; then
+    iptables $IPTABLES_RULE
+    logger "Regla de iptables para bloquear ping a 192.168.10.2 ANADIDA por $IFACE."
+fi
+exit 0

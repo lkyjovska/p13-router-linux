@@ -35,9 +35,14 @@ nav:
   - 5. traceroute: 05-traceroute.md
   - 6. DHCP: 06-dhcp.md
   - 7. Bonjour y APIPA: 07-bonjour-apipa.md
-  - 8. dig: 08-dig.md
-  - 9. Balanceador 75/25: 09-balanceador.md
-  - 10. Problemas: 10-problemas.md
+  - 8. curl y velocidad: 08-curl.md
+  - 9. dig: 09-dig.md
+  - 10. Balanceador 75/25: 10-balanceador.md
+  - 11. Límite de 1 Mbit/s: 11-limite.md
+  - 12. Dos WAN: 12-dos-wan.md
+  - 13. Reglas al arrancar: 13-al-arrancar.md
+  - 14. Problemas: 14-problemas.md
+  - 15. Archivos de la entrega: 15-entrega.md
   - Glosario: glosario.md
 
 markdown_extensions:

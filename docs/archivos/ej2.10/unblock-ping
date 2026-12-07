@@ -1,0 +1,17 @@
+#!/bin/bash
+# Se ejecuta DESPUES de bajar CUALQUIER interfaz (ejercicio 2.10)
+# Ignoramos la interfaz de loopback (lo)
+if [ "$IFACE" = "lo" ]; then
+    exit 0
+fi
+# Contamos cuantas interfaces (sin contar lo) siguen activas
+UP_INTERFACES=$(ip -o link show up | grep -v 'LOOPBACK' | wc -l)
+# Solo si era la ULTIMA en caer, quitamos la regla
+if [ "$UP_INTERFACES" -eq 0 ]; then
+    IPTABLES_RULE="-D OUTPUT -p icmp --icmp-type echo-request -d 192.168.10.2 -j DROP"
+    if iptables-save | grep -q -- "-d 192.168.10.2/32 -p icmp -m icmp --icmp-type 8 -j DROP"; then
+        iptables $IPTABLES_RULE
+        logger "Regla de iptables para bloquear ping a 192.168.10.2 ELIMINADA (ultima interfaz caida: $IFACE)."
+    fi
+fi
+exit 0

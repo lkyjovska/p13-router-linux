@@ -20,3 +20,10 @@
 | **PTR** | Registro DNS que dice el nombre de una IP |
 | **Balanceador** | Reparte visitas entre varios servidores |
 | **systemd / servicio** | Lo que arranca programas solos al encender |
+| **hashlimit** | Módulo de iptables que cuenta el tráfico de cada IP y actúa si se pasa |
+| **Tabla de rutas** | Mapa de carreteras de Linux. Puede haber varios (`main`, `t10`, `100`) |
+| **ip rule** | Regla que dice qué mapa usar según de dónde viene el paquete |
+| **multipath / nexthop** | Ruta con varias salidas, cada una con su peso |
+| **pre-up / post-down** | Órdenes que se ejecutan antes de levantar / después de bajar una tarjeta |
+| **if-pre-up.d** | Carpeta de scripts que se ejecutan con **cualquier** tarjeta |
+| **registro A** | Registro DNS que dice la IP de un nombre |

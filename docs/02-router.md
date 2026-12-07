@@ -114,7 +114,7 @@ Las reglas de iptables viven en memoria: al apagar, desaparecen. Un **servicio d
 !!! tip "Analogía"
     El script es la **receta** y el servicio es la **alarma** que cada mañana dice «¡haz la receta!».
 
-📥 Descargas: [router1.sh](archivos/router1.sh) · [router.service](archivos/router.service)
+📥 Descargas: [router.sh](archivos/ej2.2/router.sh) · [router.service](archivos/ej2.2/router.service)
 
 ## El resultado
 

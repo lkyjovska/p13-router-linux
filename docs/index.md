@@ -43,7 +43,7 @@ flowchart TB
   WAN --- E33
   E38 --- DEV
   E39 --- LEIA
-  classDef router fill:#DBEAFE,color:#1F3864,stroke:#1F3864
+  classDef router fill:#1F3864,color:#fff,stroke:#1F3864
   classDef lan fill:#DCFCE7,stroke:#14532d,color:#14532d
   classDef dmz fill:#DBEAFE,stroke:#1e3a5f,color:#1e3a5f
   classDef ext fill:#F3F4F6,stroke:#6B7280,color:#111
@@ -78,9 +78,13 @@ flowchart TB
 5. [¿Por dónde sale?](05-traceroute.md): traceroute.
 6. [Pedir y devolver una IP](06-dhcp.md): DHCP.
 7. [Bonjour y APIPA](07-bonjour-apipa.md).
-8. [El nombre de una IP](08-dig.md): dig.
-9. [Balanceador 75/25](09-balanceador.md).
-10. [Problemas y soluciones](10-problemas.md) y [Glosario](glosario.md).
+8. [¿Llego a internet? ¿A qué velocidad?](08-curl.md): curl.
+9. [Nombres e IPs](09-dig.md): dig.
+10. [Balanceador 75/25](10-balanceador.md).
+11. [Limitar a 1 Mbit/s](11-limite.md): hashlimit.
+12. [Dos salidas a internet](12-dos-wan.md): dos WAN.
+13. [Reglas que se ponen solas](13-al-arrancar.md): pre-up y post-down.
+14. [Problemas y soluciones](14-problemas.md), [Archivos de la entrega](15-entrega.md) y [Glosario](glosario.md).
 
 !!! info "Leyenda de los comandos"
     Encima de cada comando pone **en qué máquina** se escribe: 🖥️ **PC** (PowerShell de Windows), 🛡️ **chewie**, 💼 **devops**, 🪟 **leia**.

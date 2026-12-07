@@ -1,4 +1,4 @@
-# 9. Balanceador de carga 75 % / 25 %
+# 10. Balanceador de carga 75 % / 25 %
 
 !!! abstract "En una frase"
     Las visitas al **puerto 80 de chewie** se reparten al azar: **3 de cada 4 a leia** y **1 de cada 4 a devops**.
@@ -22,7 +22,7 @@ flowchart LR
 
 leia ya escuchaba en el 80. En devops se añade el 80 al Docker:
 
-💼 **devops** · [compose.yaml](archivos/compose.yaml)
+💼 **devops** · [compose.yaml](archivos/ej2.4/compose.yaml)
 
 ```yaml
     ports:
@@ -68,4 +68,4 @@ sudo iptables -t nat -A PREROUTING -m addrtype --dst-type LOCAL -p tcp --dport 8
 
 ## 4 · Que no se pierda
 
-Las reglas se añadieron a una copia del script, **router1.sh** (sección 5b), y el servicio arranca ese script. Copia de todas las reglas: `sudo iptables-save > reglas_iptables.txt`.
+Las reglas están en **router.sh** (sección 5b) y el servicio `router.service` lo ejecuta en cada arranque. 📥 [router.sh](archivos/ej2.7/router.sh). Copia de todas las reglas: `sudo iptables-save > reglas_iptables.txt`.
